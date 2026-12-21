@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autoenchant",
+  "version": "${version}",
+  "name": "AutoEnchant",
+  "description": "Automatycznie klika przedmiot 'Zaczaruj przedmiot' do wylosowania bonusu w wybranym zakresie %. GUI pod klawiszem Z.",
+  "authors": ["AutoEnchant"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.autoenchant.AutoEnchantMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
